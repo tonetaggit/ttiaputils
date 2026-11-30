@@ -7403,70 +7403,70 @@
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/MarkerPinProvider.swift",
       "kind": "IntegerLiteral",
-      "offset": 5659,
+      "offset": 6180,
       "length": 2,
       "value": "36"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/MarkerPinProvider.swift",
       "kind": "IntegerLiteral",
-      "offset": 5837,
+      "offset": 6358,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/MarkerPinProvider.swift",
       "kind": "IntegerLiteral",
-      "offset": 5847,
+      "offset": 6368,
       "length": 3,
       "value": "174"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/MarkerPinProvider.swift",
       "kind": "IntegerLiteral",
-      "offset": 5851,
+      "offset": 6372,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/MarkerPinProvider.swift",
       "kind": "IntegerLiteral",
-      "offset": 5862,
+      "offset": 6383,
       "length": 3,
       "value": "158"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/MarkerPinProvider.swift",
       "kind": "IntegerLiteral",
-      "offset": 5866,
+      "offset": 6387,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/MarkerPinProvider.swift",
       "kind": "IntegerLiteral",
-      "offset": 5878,
+      "offset": 6399,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/MarkerPinProvider.swift",
       "kind": "IntegerLiteral",
-      "offset": 5945,
+      "offset": 6466,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/MarkerPinProvider.swift",
       "kind": "IntegerLiteral",
-      "offset": 5951,
+      "offset": 6472,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/MarkerPinProvider.swift",
       "kind": "StringLiteral",
-      "offset": 6256,
+      "offset": 6777,
       "length": 11,
       "value": "\"image_set\""
     },
