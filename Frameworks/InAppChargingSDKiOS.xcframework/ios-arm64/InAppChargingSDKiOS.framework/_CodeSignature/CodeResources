@@ -830,23 +830,23 @@
 		</data>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		ul0bdDOoEn3e+8EAEF+20DEkKEo=
+		cmqk4y/Ctv7pKphaquN9MNCV8oc=
 		</data>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		OjkcOH0Tw0qbCpVtkosPO05Mgfk=
+		dzx6BvYEqyUAfmikk4UOQ5edFrs=
 		</data>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		uSfvkPSlfwbMpQx5OXPz8ygIxfw=
+		hMFRlvZrPaeDjohnDtrBz04187k=
 		</data>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		OjkcOH0Tw0qbCpVtkosPO05Mgfk=
+		dzx6BvYEqyUAfmikk4UOQ5edFrs=
 		</data>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		fEo0jukBnLKsAjNYV8cvznkusHY=
+		lqGHtbSahS70UYyI9B7fOKwSjFE=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -2499,55 +2499,55 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ul0bdDOoEn3e+8EAEF+20DEkKEo=
+			cmqk4y/Ctv7pKphaquN9MNCV8oc=
 			</data>
 			<key>hash2</key>
 			<data>
-			O+VnjVyW7sikmYqKv8chRibOyEK9NRahCOzkj1S6uJw=
+			cRVmx6MUoMoQPss6N1ibTB2GBLCM4FhpgAOv/RYJIqs=
 			</data>
 		</dict>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			OjkcOH0Tw0qbCpVtkosPO05Mgfk=
+			dzx6BvYEqyUAfmikk4UOQ5edFrs=
 			</data>
 			<key>hash2</key>
 			<data>
-			0n7IBaPjTnXv8dgq7nNBMkHZSNKIVMeXqSU/8iJVUj4=
+			d/qtyMcV5nAx0ph92DA1B2+EhGrA4mdYMnFn5dnUfJk=
 			</data>
 		</dict>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			uSfvkPSlfwbMpQx5OXPz8ygIxfw=
+			hMFRlvZrPaeDjohnDtrBz04187k=
 			</data>
 			<key>hash2</key>
 			<data>
-			Cx/er2Rp0x4MjeJIk4d2B4WW6u2nhfARC11xzj/0Q50=
+			oA5SSNjAxxwmjhr9S00cwevHHtlQpkSQ5YEbDQx3cgs=
 			</data>
 		</dict>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			OjkcOH0Tw0qbCpVtkosPO05Mgfk=
+			dzx6BvYEqyUAfmikk4UOQ5edFrs=
 			</data>
 			<key>hash2</key>
 			<data>
-			0n7IBaPjTnXv8dgq7nNBMkHZSNKIVMeXqSU/8iJVUj4=
+			d/qtyMcV5nAx0ph92DA1B2+EhGrA4mdYMnFn5dnUfJk=
 			</data>
 		</dict>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			fEo0jukBnLKsAjNYV8cvznkusHY=
+			lqGHtbSahS70UYyI9B7fOKwSjFE=
 			</data>
 			<key>hash2</key>
 			<data>
-			OaL7u1oA9x6JfeogRI9CGKLHqSrLTv97lFZ+NqR2kos=
+			psTGn+dsUwqRj6efGr9/h7wy8Lz5l3WtWOUe+uBHGMo=
 			</data>
 		</dict>
 	</dict>
