@@ -52,6 +52,12 @@ public struct HomeCardCharger : Swift.Equatable {
     get
   }
   public static func getHelperFlowViewController(with request: InAppChargingSDKiOS.IACFlowRequest, viewController: UIKit.UIViewController) throws -> UIKit.UIViewController
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func debugStoredSession(forVin vin: Swift.String) -> [Swift.String : Swift.String]?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func openPayment(with request: InAppChargingSDKiOS.IACOpenPaymentRequest, from viewController: UIKit.UIViewController, onError: ((Swift.String) -> Swift.Void)? = nil)
+  #endif
   public static func openChargerCard(with request: InAppChargingSDKiOS.IACFlowRequest, charger: InAppChargingSDKiOS.HomeCardCharger, viewController: UIKit.UIViewController) throws -> UIKit.UIViewController
   #if compiler(>=5.3) && $NonescapableTypes
   public static func requestToRegisterDevice(with request: InAppChargingSDKiOS.IACFlowRequest, completion: @escaping (Swift.Result<Swift.Bool, any Swift.Error>) -> Swift.Void)
@@ -86,6 +92,52 @@ final public class FastagSdkIos {
   public static func ValidateVRN(vrn: Swift.String, userId: Swift.String) async -> Swift.Bool
   public static func ValidateVRN(vrn: Swift.String, userId: Swift.String, completion: @escaping (Swift.Bool) -> Swift.Void)
   @objc deinit
+}
+public struct IACOpenPaymentRequest {
+  public var amount: Swift.String
+  public var upiAppName: Swift.String
+  public var unitRate: Swift.String
+  public var discountPerUnit: Swift.String
+  public var taxPercent: Swift.String
+  public var convFeePercent: Swift.String
+  public var chargerId: Swift.String
+  public var connectorId: Swift.String
+  public var connectorStandard: Swift.String
+  public var connectorPower: Swift.String
+  public var connectorPowerType: Swift.String
+  public var gunRef: Swift.String
+  public var locationId: Swift.String
+  public var partner: Swift.String
+  public var partyId: Swift.String
+  public var locationName: Swift.String
+  public var merchantLat: Swift.String
+  public var merchantLng: Swift.String
+  public var cpoId: Swift.String
+  public var cpoName: Swift.String
+  public var cpoImageUrl: Swift.String
+  public var city: Swift.String
+  public var state: Swift.String
+  public var isMegaCharger: Swift.Bool
+  public var isDotEvCharger: Swift.Bool
+  public var sessionId: Swift.String
+  public var appId: Swift.String
+  public var oemId: Swift.String
+  public var oemModelId: Swift.String
+  public var bearerToken: Swift.String
+  public var vehicleID: Swift.String
+  public var vehicleRegNumber: Swift.String
+  public var phoneNumber: Swift.String
+  public var userName: Swift.String
+  public var carModelName: Swift.String
+  public var carProductLineName: Swift.String
+  public var carImageUrl: Swift.String
+  public var vehicleLineType: Swift.String
+  public var tmlCarInfo: Swift.String
+  public var convenienceFee: Swift.String
+  public var overChargeValue: Swift.String
+  public var loadingMessage: Swift.String
+  public var loadingTitle: Swift.String
+  public init(amount: Swift.String, upiAppName: Swift.String, unitRate: Swift.String, discountPerUnit: Swift.String = "0", taxPercent: Swift.String = "0", convFeePercent: Swift.String = "0", chargerId: Swift.String, connectorId: Swift.String = "", connectorStandard: Swift.String = "", connectorPower: Swift.String = "", connectorPowerType: Swift.String = "", gunRef: Swift.String = "", locationId: Swift.String, partner: Swift.String, partyId: Swift.String = "", locationName: Swift.String = "", merchantLat: Swift.String = "", merchantLng: Swift.String = "", cpoId: Swift.String = "", cpoName: Swift.String = "", cpoImageUrl: Swift.String = "", city: Swift.String = "", state: Swift.String = "", isMegaCharger: Swift.Bool = false, isDotEvCharger: Swift.Bool = false, sessionId: Swift.String, appId: Swift.String, oemId: Swift.String, oemModelId: Swift.String, bearerToken: Swift.String, vehicleID: Swift.String, vehicleRegNumber: Swift.String = "", phoneNumber: Swift.String = "", userName: Swift.String = "", carModelName: Swift.String = "", carProductLineName: Swift.String = "", carImageUrl: Swift.String = "", vehicleLineType: Swift.String = "", tmlCarInfo: Swift.String = "", convenienceFee: Swift.String = "", overChargeValue: Swift.String = "", loadingMessage: Swift.String = "", loadingTitle: Swift.String = "")
 }
 @_hasMissingDesignatedInitializers @usableFromInline
 final internal class TTDeviceIDManager {
