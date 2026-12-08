@@ -1832,7 +1832,7 @@
           {
             "kind": "Function",
             "name": "openPayment",
-            "printedName": "openPayment(with:from:onError:)",
+            "printedName": "openPayment(with:from:sdkRequest:onError:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -1850,6 +1850,21 @@
                 "name": "UIViewController",
                 "printedName": "UIKit.UIViewController",
                 "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "InAppChargingSDKiOS.IACFlowRequest?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "IACFlowRequest",
+                    "printedName": "InAppChargingSDKiOS.IACFlowRequest",
+                    "usr": "s:19InAppChargingSDKiOS14IACFlowRequestV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -1880,8 +1895,8 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:19InAppChargingSDKiOS0abc4SDkiE0C11openPayment4with4from7onErroryAA07IACOpenH7RequestV_So16UIViewControllerCySScSgtFZ",
-            "mangledName": "$s19InAppChargingSDKiOS0abc4SDkiE0C11openPayment4with4from7onErroryAA07IACOpenH7RequestV_So16UIViewControllerCySScSgtFZ",
+            "usr": "s:19InAppChargingSDKiOS0abc4SDkiE0C11openPayment4with4from10sdkRequest7onErroryAA07IACOpenhL0V_So16UIViewControllerCAA07IACFlowL0VSgySScSgtFZ",
+            "mangledName": "$s19InAppChargingSDKiOS0abc4SDkiE0C11openPayment4with4from10sdkRequest7onErroryAA07IACOpenhL0V_So16UIViewControllerCAA07IACFlowL0VSgySScSgtFZ",
             "moduleName": "InAppChargingSDKiOS",
             "static": true,
             "declAttributes": [
@@ -12743,77 +12758,84 @@
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1380,
+      "offset": 1387,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1410,
+      "offset": 1417,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1449,
+      "offset": 1456,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1637,
+      "offset": 1644,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 9713,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 17660,
+      "offset": 18896,
       "length": 4,
       "value": "0x00"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 17667,
+      "offset": 18903,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 17679,
+      "offset": 18915,
       "length": 4,
       "value": "0xAF"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 17686,
+      "offset": 18922,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 17697,
+      "offset": 18933,
       "length": 4,
       "value": "0x9E"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 17704,
+      "offset": 18940,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 17716,
+      "offset": 18952,
       "length": 1,
       "value": "1"
     },
@@ -13240,7 +13262,7 @@
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/TTHelper.swift",
       "kind": "BooleanLiteral",
-      "offset": 4759,
+      "offset": 4956,
       "length": 5,
       "value": "false"
     },

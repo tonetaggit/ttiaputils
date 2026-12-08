@@ -56,7 +56,7 @@ public struct HomeCardCharger : Swift.Equatable {
   public static func debugStoredSession(forVin vin: Swift.String) -> [Swift.String : Swift.String]?
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
-  public static func openPayment(with request: InAppChargingSDKiOS.IACOpenPaymentRequest, from viewController: UIKit.UIViewController, onError: ((Swift.String) -> Swift.Void)? = nil)
+  public static func openPayment(with request: InAppChargingSDKiOS.IACOpenPaymentRequest, from viewController: UIKit.UIViewController, sdkRequest: InAppChargingSDKiOS.IACFlowRequest? = nil, onError: ((Swift.String) -> Swift.Void)? = nil)
   #endif
   public static func openChargerCard(with request: InAppChargingSDKiOS.IACFlowRequest, charger: InAppChargingSDKiOS.HomeCardCharger, viewController: UIKit.UIViewController) throws -> UIKit.UIViewController
   #if compiler(>=5.3) && $NonescapableTypes
