@@ -12786,56 +12786,56 @@
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 9713,
+      "offset": 9719,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 18896,
+      "offset": 21189,
       "length": 4,
       "value": "0x00"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 18903,
+      "offset": 21196,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 18915,
+      "offset": 21208,
       "length": 4,
       "value": "0xAF"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 18922,
+      "offset": 21215,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 18933,
+      "offset": 21226,
       "length": 4,
       "value": "0x9E"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 18940,
+      "offset": 21233,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/OpenPaymentViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 18952,
+      "offset": 21245,
       "length": 1,
       "value": "1"
     },
@@ -13262,7 +13262,7 @@
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/TTHelper.swift",
       "kind": "BooleanLiteral",
-      "offset": 4956,
+      "offset": 4962,
       "length": 5,
       "value": "false"
     },
