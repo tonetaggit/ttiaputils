@@ -162,6 +162,7 @@ public enum IACFlowRequestError : Swift.Error {
   case missingXapiKey
   case missingVid
   case missingClientId
+  case missingUserName
   public static func == (a: InAppChargingSDKiOS.IACFlowRequestError, b: InAppChargingSDKiOS.IACFlowRequestError) -> Swift.Bool
   public func hash(into hasher: inout Swift.Hasher)
   public var hashValue: Swift.Int {
@@ -181,6 +182,7 @@ public enum FastagFlowRequestError : Swift.Error {
   case missingVehicleVariant
   case missingTheme
   case missingVin
+  case missingUserName
   public static func == (a: InAppChargingSDKiOS.FastagFlowRequestError, b: InAppChargingSDKiOS.FastagFlowRequestError) -> Swift.Bool
   public func hash(into hasher: inout Swift.Hasher)
   public var hashValue: Swift.Int {

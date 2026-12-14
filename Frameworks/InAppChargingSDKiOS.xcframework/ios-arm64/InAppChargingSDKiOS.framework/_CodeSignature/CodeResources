@@ -830,11 +830,11 @@
 		</data>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		NYIXSMkRDFX01Rnnzny6Nrap0HM=
+		55u/LFQsFE4zATks5RJhz0f3vPY=
 		</data>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		T6uwMMR9PZTE1wAv3tiYQW9Wdso=
+		xhbPpDH/9W9hnQk95OqnTp3ymYA=
 		</data>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
@@ -842,11 +842,11 @@
 		</data>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		T6uwMMR9PZTE1wAv3tiYQW9Wdso=
+		xhbPpDH/9W9hnQk95OqnTp3ymYA=
 		</data>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		oF3/SOUgtIgPpS5JFfVxhAMX0fQ=
+		JHxT2ukBnKoqKgPJ7eOR2FyGqnk=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -2499,22 +2499,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			NYIXSMkRDFX01Rnnzny6Nrap0HM=
+			55u/LFQsFE4zATks5RJhz0f3vPY=
 			</data>
 			<key>hash2</key>
 			<data>
-			WbTuI1t7hWPKFp4AYn0pgu+QDScZbmByqC+iXIO9C6U=
+			sZC5Wva0ed7qP0WqWOYNDM6/XYNqcZVo4XY5Z9HOUoU=
 			</data>
 		</dict>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			T6uwMMR9PZTE1wAv3tiYQW9Wdso=
+			xhbPpDH/9W9hnQk95OqnTp3ymYA=
 			</data>
 			<key>hash2</key>
 			<data>
-			PCnqtlMySaQZjsF1YaB4comicSsGtT9K+GdWzv7Zl+A=
+			ghQyVJNAb0CW2shVeaOYP4uClePAs+elV30xWwnvQ60=
 			</data>
 		</dict>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.swiftdoc</key>
@@ -2532,22 +2532,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			T6uwMMR9PZTE1wAv3tiYQW9Wdso=
+			xhbPpDH/9W9hnQk95OqnTp3ymYA=
 			</data>
 			<key>hash2</key>
 			<data>
-			PCnqtlMySaQZjsF1YaB4comicSsGtT9K+GdWzv7Zl+A=
+			ghQyVJNAb0CW2shVeaOYP4uClePAs+elV30xWwnvQ60=
 			</data>
 		</dict>
 		<key>Modules/InAppChargingSDKiOS.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			oF3/SOUgtIgPpS5JFfVxhAMX0fQ=
+			JHxT2ukBnKoqKgPJ7eOR2FyGqnk=
 			</data>
 			<key>hash2</key>
 			<data>
-			hIkkeRWZnujhvsUcm0l4pfE6jk2ChPfCtBBxi/ny0RQ=
+			y0aJwuxxezuyUGr2b5JiIP/Zq6KqLKJYRBWi/JBHoxI=
 			</data>
 		</dict>
 	</dict>

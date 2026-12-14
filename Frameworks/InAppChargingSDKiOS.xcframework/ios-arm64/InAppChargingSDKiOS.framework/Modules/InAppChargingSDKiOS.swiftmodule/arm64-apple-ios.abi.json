@@ -1586,6 +1586,63 @@
       },
       {
         "kind": "Import",
+        "name": "Flutter",
+        "printedName": "Flutter",
+        "declKind": "Import",
+        "moduleName": "InAppChargingSDKiOS",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "InAppChargingSDKiOS"
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "InAppChargingSDKiOS",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "PhotosUI",
+        "printedName": "PhotosUI",
+        "declKind": "Import",
+        "moduleName": "InAppChargingSDKiOS",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "ImageIO",
+        "printedName": "ImageIO",
+        "declKind": "Import",
+        "moduleName": "InAppChargingSDKiOS",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UniformTypeIdentifiers",
+        "printedName": "UniformTypeIdentifiers",
+        "declKind": "Import",
+        "moduleName": "InAppChargingSDKiOS",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -2804,63 +2861,6 @@
         "declAttributes": [
           "AccessControl",
           "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Flutter",
-        "printedName": "Flutter",
-        "declKind": "Import",
-        "moduleName": "InAppChargingSDKiOS",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "InAppChargingSDKiOS"
-      },
-      {
-        "kind": "Import",
-        "name": "AVFoundation",
-        "printedName": "AVFoundation",
-        "declKind": "Import",
-        "moduleName": "InAppChargingSDKiOS",
-        "declAttributes": [
-          "AccessControl"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "PhotosUI",
-        "printedName": "PhotosUI",
-        "declKind": "Import",
-        "moduleName": "InAppChargingSDKiOS",
-        "declAttributes": [
-          "AccessControl"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "ImageIO",
-        "printedName": "ImageIO",
-        "declKind": "Import",
-        "moduleName": "InAppChargingSDKiOS",
-        "declAttributes": [
-          "AccessControl"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UniformTypeIdentifiers",
-        "printedName": "UniformTypeIdentifiers",
-        "declKind": "Import",
-        "moduleName": "InAppChargingSDKiOS",
-        "declAttributes": [
-          "AccessControl"
         ]
       },
       {
@@ -8408,6 +8408,43 @@
             "moduleName": "InAppChargingSDKiOS"
           },
           {
+            "kind": "Var",
+            "name": "missingUserName",
+            "printedName": "missingUserName",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(InAppChargingSDKiOS.IACFlowRequestError.Type) -> InAppChargingSDKiOS.IACFlowRequestError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "IACFlowRequestError",
+                    "printedName": "InAppChargingSDKiOS.IACFlowRequestError",
+                    "usr": "s:19InAppChargingSDKiOS19IACFlowRequestErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "InAppChargingSDKiOS.IACFlowRequestError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "IACFlowRequestError",
+                        "printedName": "InAppChargingSDKiOS.IACFlowRequestError",
+                        "usr": "s:19InAppChargingSDKiOS19IACFlowRequestErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19InAppChargingSDKiOS19IACFlowRequestErrorO15missingUserNameyA2CmF",
+            "mangledName": "$s19InAppChargingSDKiOS19IACFlowRequestErrorO15missingUserNameyA2CmF",
+            "moduleName": "InAppChargingSDKiOS"
+          },
+          {
             "kind": "Function",
             "name": "==",
             "printedName": "==(_:_:)",
@@ -8817,6 +8854,43 @@
             "declKind": "EnumElement",
             "usr": "s:19InAppChargingSDKiOS22FastagFlowRequestErrorO10missingVinyA2CmF",
             "mangledName": "$s19InAppChargingSDKiOS22FastagFlowRequestErrorO10missingVinyA2CmF",
+            "moduleName": "InAppChargingSDKiOS"
+          },
+          {
+            "kind": "Var",
+            "name": "missingUserName",
+            "printedName": "missingUserName",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(InAppChargingSDKiOS.FastagFlowRequestError.Type) -> InAppChargingSDKiOS.FastagFlowRequestError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FastagFlowRequestError",
+                    "printedName": "InAppChargingSDKiOS.FastagFlowRequestError",
+                    "usr": "s:19InAppChargingSDKiOS22FastagFlowRequestErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "InAppChargingSDKiOS.FastagFlowRequestError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FastagFlowRequestError",
+                        "printedName": "InAppChargingSDKiOS.FastagFlowRequestError",
+                        "usr": "s:19InAppChargingSDKiOS22FastagFlowRequestErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19InAppChargingSDKiOS22FastagFlowRequestErrorO15missingUserNameyA2CmF",
+            "mangledName": "$s19InAppChargingSDKiOS22FastagFlowRequestErrorO15missingUserNameyA2CmF",
             "moduleName": "InAppChargingSDKiOS"
           },
           {
