@@ -1652,6 +1652,265 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "InAppChargingSDKiOS"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "RfidButtonState",
+        "printedName": "RfidButtonState",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "loading",
+            "printedName": "loading",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(InAppChargingSDKiOS.RfidButtonState.Type) -> InAppChargingSDKiOS.RfidButtonState",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RfidButtonState",
+                    "printedName": "InAppChargingSDKiOS.RfidButtonState",
+                    "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "InAppChargingSDKiOS.RfidButtonState.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RfidButtonState",
+                        "printedName": "InAppChargingSDKiOS.RfidButtonState",
+                        "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO7loadingyA2CmF",
+            "mangledName": "$s19InAppChargingSDKiOS15RfidButtonStateO7loadingyA2CmF",
+            "moduleName": "InAppChargingSDKiOS"
+          },
+          {
+            "kind": "Var",
+            "name": "hide",
+            "printedName": "hide",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(InAppChargingSDKiOS.RfidButtonState.Type) -> InAppChargingSDKiOS.RfidButtonState",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RfidButtonState",
+                    "printedName": "InAppChargingSDKiOS.RfidButtonState",
+                    "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "InAppChargingSDKiOS.RfidButtonState.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RfidButtonState",
+                        "printedName": "InAppChargingSDKiOS.RfidButtonState",
+                        "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO4hideyA2CmF",
+            "mangledName": "$s19InAppChargingSDKiOS15RfidButtonStateO4hideyA2CmF",
+            "moduleName": "InAppChargingSDKiOS"
+          },
+          {
+            "kind": "Var",
+            "name": "show",
+            "printedName": "show",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(InAppChargingSDKiOS.RfidButtonState.Type) -> InAppChargingSDKiOS.RfidButtonState",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RfidButtonState",
+                    "printedName": "InAppChargingSDKiOS.RfidButtonState",
+                    "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "InAppChargingSDKiOS.RfidButtonState.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RfidButtonState",
+                        "printedName": "InAppChargingSDKiOS.RfidButtonState",
+                        "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO4showyA2CmF",
+            "mangledName": "$s19InAppChargingSDKiOS15RfidButtonStateO4showyA2CmF",
+            "moduleName": "InAppChargingSDKiOS"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RfidButtonState",
+                "printedName": "InAppChargingSDKiOS.RfidButtonState",
+                "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RfidButtonState",
+                "printedName": "InAppChargingSDKiOS.RfidButtonState",
+                "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s19InAppChargingSDKiOS15RfidButtonStateO2eeoiySbAC_ACtFZ",
+            "moduleName": "InAppChargingSDKiOS",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO9hashValueSivp",
+            "mangledName": "$s19InAppChargingSDKiOS15RfidButtonStateO9hashValueSivp",
+            "moduleName": "InAppChargingSDKiOS",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO9hashValueSivg",
+                "mangledName": "$s19InAppChargingSDKiOS15RfidButtonStateO9hashValueSivg",
+                "moduleName": "InAppChargingSDKiOS",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s19InAppChargingSDKiOS15RfidButtonStateO4hash4intoys6HasherVz_tF",
+            "moduleName": "InAppChargingSDKiOS",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO",
+        "mangledName": "$s19InAppChargingSDKiOS15RfidButtonStateO",
+        "moduleName": "InAppChargingSDKiOS",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
         "kind": "TypeDecl",
         "name": "InAppChargingSDkiOS",
         "printedName": "InAppChargingSDkiOS",
@@ -1788,6 +2047,128 @@
                 "declKind": "Accessor",
                 "usr": "s:19InAppChargingSDKiOS0abc4SDkiE0C15isFastagSdkOpenSbvgZ",
                 "mangledName": "$s19InAppChargingSDKiOS0abc4SDkiE0C15isFastagSdkOpenSbvgZ",
+                "moduleName": "InAppChargingSDKiOS",
+                "static": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "rfidButtonState",
+            "printedName": "rfidButtonState",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RfidButtonState",
+                "printedName": "InAppChargingSDKiOS.RfidButtonState",
+                "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19InAppChargingSDKiOS0abc4SDkiE0C15rfidButtonStateAA04RfidhI0OvpZ",
+            "mangledName": "$s19InAppChargingSDKiOS0abc4SDkiE0C15rfidButtonStateAA04RfidhI0OvpZ",
+            "moduleName": "InAppChargingSDKiOS",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RfidButtonState",
+                    "printedName": "InAppChargingSDKiOS.RfidButtonState",
+                    "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19InAppChargingSDKiOS0abc4SDkiE0C15rfidButtonStateAA04RfidhI0OvgZ",
+                "mangledName": "$s19InAppChargingSDKiOS0abc4SDkiE0C15rfidButtonStateAA04RfidhI0OvgZ",
+                "moduleName": "InAppChargingSDKiOS",
+                "static": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "rfidButtonStatePublisher",
+            "printedName": "rfidButtonStatePublisher",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AnyPublisher",
+                "printedName": "Combine.AnyPublisher<InAppChargingSDKiOS.RfidButtonState, Swift.Never>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RfidButtonState",
+                    "printedName": "InAppChargingSDKiOS.RfidButtonState",
+                    "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Never",
+                    "printedName": "Swift.Never",
+                    "usr": "s:s5NeverO"
+                  }
+                ],
+                "usr": "s:7Combine12AnyPublisherV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19InAppChargingSDKiOS0abc4SDkiE0C24rfidButtonStatePublisher7Combine03AnyJ0VyAA04RfidhI0Os5NeverOGvpZ",
+            "mangledName": "$s19InAppChargingSDKiOS0abc4SDkiE0C24rfidButtonStatePublisher7Combine03AnyJ0VyAA04RfidhI0Os5NeverOGvpZ",
+            "moduleName": "InAppChargingSDKiOS",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AnyPublisher",
+                    "printedName": "Combine.AnyPublisher<InAppChargingSDKiOS.RfidButtonState, Swift.Never>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RfidButtonState",
+                        "printedName": "InAppChargingSDKiOS.RfidButtonState",
+                        "usr": "s:19InAppChargingSDKiOS15RfidButtonStateO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Never",
+                        "printedName": "Swift.Never",
+                        "usr": "s:s5NeverO"
+                      }
+                    ],
+                    "usr": "s:7Combine12AnyPublisherV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19InAppChargingSDKiOS0abc4SDkiE0C24rfidButtonStatePublisher7Combine03AnyJ0VyAA04RfidhI0Os5NeverOGvgZ",
+                "mangledName": "$s19InAppChargingSDKiOS0abc4SDkiE0C24rfidButtonStatePublisher7Combine03AnyJ0VyAA04RfidhI0Os5NeverOGvgZ",
                 "moduleName": "InAppChargingSDKiOS",
                 "static": true,
                 "declAttributes": [
@@ -2004,6 +2385,29 @@
               "RawDocComment"
             ],
             "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "openRFID",
+            "printedName": "openRFID()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19InAppChargingSDKiOS0abc4SDkiE0C8openRFIDyyFZ",
+            "mangledName": "$s19InAppChargingSDKiOS0abc4SDkiE0C8openRFIDyyFZ",
+            "moduleName": "InAppChargingSDKiOS",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
             "funcSelfKind": "NonMutating"
           },
           {
@@ -9816,119 +10220,126 @@
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "BooleanLiteral",
-      "offset": 4670,
+      "offset": 4711,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 13321,
+      "offset": 13362,
       "length": 13,
       "value": "\"login_token\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 13356,
+      "offset": 13397,
       "length": 8,
       "value": "\"app_id\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 13386,
+      "offset": 13427,
       "length": 8,
       "value": "\"oem_id\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 13421,
+      "offset": 13462,
       "length": 14,
       "value": "\"oem_model_id\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 13461,
+      "offset": 13502,
       "length": 12,
       "value": "\"vehicle_id\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 13506,
+      "offset": 13547,
       "length": 20,
       "value": "\"vehicle_reg_number\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 13830,
+      "offset": 14002,
       "length": 12,
       "value": "\"session_id\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 13868,
+      "offset": 14040,
       "length": 13,
       "value": "\"ios_gmp_key\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 13912,
+      "offset": 14084,
       "length": 17,
       "value": "\"payment_enabled\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 16652,
+      "offset": 14129,
+      "length": 14,
+      "value": "\"rfid_enabled\""
+    },
+    {
+      "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
+      "kind": "StringLiteral",
+      "offset": 17160,
       "length": 15,
       "value": "\"vehicle_state\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 16844,
+      "offset": 17352,
       "length": 13,
       "value": "\"gpsLatitude\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 16886,
+      "offset": 17394,
       "length": 14,
       "value": "\"gpsLongitude\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 17411,
+      "offset": 17919,
       "length": 22,
       "value": "\"ira_map_promotion_id\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 17455,
+      "offset": 17963,
       "length": 15,
       "value": "\"ira_map_title\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 17498,
+      "offset": 18006,
       "length": 21,
       "value": "\"ira_map_description\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 17544,
+      "offset": 18052,
       "length": 19,
       "value": "\"ira_map_image_url\""
     },
@@ -12285,6 +12696,13 @@
       "value": "true"
     },
     {
+      "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/InAppChargingSDKiOS.swift",
+      "kind": "BooleanLiteral",
+      "offset": 29060,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/InternalFlutterEngine.swift",
       "kind": "BooleanLiteral",
       "offset": 498,
@@ -12378,49 +12796,49 @@
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/InternalFlutterEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 23275,
+      "offset": 23308,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/InternalFlutterEngine.swift",
       "kind": "StringLiteral",
-      "offset": 33180,
+      "offset": 33333,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/InternalFlutterEngine.swift",
       "kind": "StringLiteral",
-      "offset": 33218,
+      "offset": 33371,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/InternalFlutterEngine.swift",
       "kind": "StringLiteral",
-      "offset": 33248,
+      "offset": 33401,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/InternalFlutterEngine.swift",
       "kind": "StringLiteral",
-      "offset": 33274,
+      "offset": 33427,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/InternalFlutterEngine.swift",
       "kind": "StringLiteral",
-      "offset": 33305,
+      "offset": 33458,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/InternalFlutterEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 33381,
+      "offset": 33567,
       "length": 5,
       "value": "false"
     },
@@ -13399,50 +13817,57 @@
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/TTDomainService.swift",
+      "kind": "BooleanLiteral",
+      "offset": 10231,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/TTDomainService.swift",
       "kind": "StringLiteral",
-      "offset": 11329,
+      "offset": 11488,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/TTDomainService.swift",
       "kind": "StringLiteral",
-      "offset": 11359,
+      "offset": 11518,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/TTDomainService.swift",
       "kind": "StringLiteral",
-      "offset": 11381,
+      "offset": 11540,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/TTDomainService.swift",
       "kind": "StringLiteral",
-      "offset": 11408,
+      "offset": 11567,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/TTHelper.swift",
       "kind": "BooleanLiteral",
-      "offset": 925,
+      "offset": 958,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/TTHelper.swift",
       "kind": "BooleanLiteral",
-      "offset": 1001,
+      "offset": 1034,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/TTHelper.swift",
       "kind": "BooleanLiteral",
-      "offset": 4962,
+      "offset": 5138,
       "length": 5,
       "value": "false"
     },

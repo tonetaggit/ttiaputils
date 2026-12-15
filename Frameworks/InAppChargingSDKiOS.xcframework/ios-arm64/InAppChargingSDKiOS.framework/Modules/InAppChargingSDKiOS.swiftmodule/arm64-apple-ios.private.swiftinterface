@@ -3,6 +3,7 @@
 // swift-module-flags: -target arm64-apple-ios14 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name InAppChargingSDKiOS
 // swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
 import SystemConfiguration.CaptiveNetwork
+import Combine
 import CoreText
 import Flutter
 import Swift
@@ -41,6 +42,16 @@ public struct HomeCardCharger : Swift.Equatable {
   public let rawJson: Swift.String
   public static func == (a: InAppChargingSDKiOS.HomeCardCharger, b: InAppChargingSDKiOS.HomeCardCharger) -> Swift.Bool
 }
+public enum RfidButtonState {
+  case loading
+  case hide
+  case show
+  public static func == (a: InAppChargingSDKiOS.RfidButtonState, b: InAppChargingSDKiOS.RfidButtonState) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
 @_hasMissingDesignatedInitializers public class InAppChargingSDkiOS {
   public static var isIapSdkOpen: Swift.Bool {
     get
@@ -51,6 +62,12 @@ public struct HomeCardCharger : Swift.Equatable {
   public static var isFastagSdkOpen: Swift.Bool {
     get
   }
+  public static var rfidButtonState: InAppChargingSDKiOS.RfidButtonState {
+    get
+  }
+  public static var rfidButtonStatePublisher: Combine.AnyPublisher<InAppChargingSDKiOS.RfidButtonState, Swift.Never> {
+    get
+  }
   public static func getHelperFlowViewController(with request: InAppChargingSDKiOS.IACFlowRequest, viewController: UIKit.UIViewController) throws -> UIKit.UIViewController
   #if compiler(>=5.3) && $NonescapableTypes
   public static func debugStoredSession(forVin vin: Swift.String) -> [Swift.String : Swift.String]?
@@ -59,6 +76,7 @@ public struct HomeCardCharger : Swift.Equatable {
   public static func openPayment(with request: InAppChargingSDKiOS.IACOpenPaymentRequest, from viewController: UIKit.UIViewController, sdkRequest: InAppChargingSDKiOS.IACFlowRequest? = nil, onError: ((Swift.String) -> Swift.Void)? = nil)
   #endif
   public static func openChargerCard(with request: InAppChargingSDKiOS.IACFlowRequest, charger: InAppChargingSDKiOS.HomeCardCharger, viewController: UIKit.UIViewController) throws -> UIKit.UIViewController
+  public static func openRFID()
   #if compiler(>=5.3) && $NonescapableTypes
   public static func requestToRegisterDevice(with request: InAppChargingSDKiOS.IACFlowRequest, completion: @escaping (Swift.Result<Swift.Bool, any Swift.Error>) -> Swift.Void)
   #endif
@@ -224,6 +242,8 @@ public enum IACVehicleType : Swift.String, Swift.CaseIterable, Swift.Codable {
     get
   }
 }
+extension InAppChargingSDKiOS.RfidButtonState : Swift.Equatable {}
+extension InAppChargingSDKiOS.RfidButtonState : Swift.Hashable {}
 extension InAppChargingSDKiOS.IACFlowRequestError : Swift.Equatable {}
 extension InAppChargingSDKiOS.IACFlowRequestError : Swift.Hashable {}
 extension InAppChargingSDKiOS.FastagFlowRequestError : Swift.Equatable {}
