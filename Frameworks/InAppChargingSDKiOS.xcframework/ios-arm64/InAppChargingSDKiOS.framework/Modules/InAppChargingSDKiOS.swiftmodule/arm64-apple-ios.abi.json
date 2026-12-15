@@ -2179,6 +2179,128 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "showNearByChargers",
+            "printedName": "showNearByChargers",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19InAppChargingSDKiOS0abc4SDkiE0C18showNearByChargersSbvpZ",
+            "mangledName": "$s19InAppChargingSDKiOS0abc4SDkiE0C18showNearByChargersSbvpZ",
+            "moduleName": "InAppChargingSDKiOS",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19InAppChargingSDKiOS0abc4SDkiE0C18showNearByChargersSbvgZ",
+                "mangledName": "$s19InAppChargingSDKiOS0abc4SDkiE0C18showNearByChargersSbvgZ",
+                "moduleName": "InAppChargingSDKiOS",
+                "static": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "showNearByChargersPublisher",
+            "printedName": "showNearByChargersPublisher",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AnyPublisher",
+                "printedName": "Combine.AnyPublisher<Swift.Bool, Swift.Never>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Never",
+                    "printedName": "Swift.Never",
+                    "usr": "s:s5NeverO"
+                  }
+                ],
+                "usr": "s:7Combine12AnyPublisherV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19InAppChargingSDKiOS0abc4SDkiE0C27showNearByChargersPublisher7Combine03AnyK0VySbs5NeverOGvpZ",
+            "mangledName": "$s19InAppChargingSDKiOS0abc4SDkiE0C27showNearByChargersPublisher7Combine03AnyK0VySbs5NeverOGvpZ",
+            "moduleName": "InAppChargingSDKiOS",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AnyPublisher",
+                    "printedName": "Combine.AnyPublisher<Swift.Bool, Swift.Never>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Never",
+                        "printedName": "Swift.Never",
+                        "usr": "s:s5NeverO"
+                      }
+                    ],
+                    "usr": "s:7Combine12AnyPublisherV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19InAppChargingSDKiOS0abc4SDkiE0C27showNearByChargersPublisher7Combine03AnyK0VySbs5NeverOGvgZ",
+                "mangledName": "$s19InAppChargingSDKiOS0abc4SDkiE0C27showNearByChargersPublisher7Combine03AnyK0VySbs5NeverOGvgZ",
+                "moduleName": "InAppChargingSDKiOS",
+                "static": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Function",
             "name": "getHelperFlowViewController",
             "printedName": "getHelperFlowViewController(with:viewController:)",
@@ -10220,126 +10342,133 @@
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "BooleanLiteral",
-      "offset": 4711,
+      "offset": 4756,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 13362,
+      "offset": 13407,
       "length": 13,
       "value": "\"login_token\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 13397,
+      "offset": 13442,
       "length": 8,
       "value": "\"app_id\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 13427,
+      "offset": 13472,
       "length": 8,
       "value": "\"oem_id\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 13462,
+      "offset": 13507,
       "length": 14,
       "value": "\"oem_model_id\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 13502,
+      "offset": 13547,
       "length": 12,
       "value": "\"vehicle_id\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 13547,
+      "offset": 13592,
       "length": 20,
       "value": "\"vehicle_reg_number\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 14002,
+      "offset": 14203,
       "length": 12,
       "value": "\"session_id\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 14040,
+      "offset": 14241,
       "length": 13,
       "value": "\"ios_gmp_key\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 14084,
+      "offset": 14285,
       "length": 17,
       "value": "\"payment_enabled\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 14129,
+      "offset": 14330,
       "length": 14,
       "value": "\"rfid_enabled\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 17160,
+      "offset": 14374,
+      "length": 17,
+      "value": "\"near_by_charger\""
+    },
+    {
+      "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
+      "kind": "StringLiteral",
+      "offset": 17700,
       "length": 15,
       "value": "\"vehicle_state\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 17352,
+      "offset": 17892,
       "length": 13,
       "value": "\"gpsLatitude\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 17394,
+      "offset": 17934,
       "length": 14,
       "value": "\"gpsLongitude\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 17919,
+      "offset": 18459,
       "length": 22,
       "value": "\"ira_map_promotion_id\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 17963,
+      "offset": 18503,
       "length": 15,
       "value": "\"ira_map_title\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 18006,
+      "offset": 18546,
       "length": 21,
       "value": "\"ira_map_description\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardApiService.swift",
       "kind": "StringLiteral",
-      "offset": 18052,
+      "offset": 18592,
       "length": 19,
       "value": "\"ira_map_image_url\""
     },
@@ -10409,210 +10538,210 @@
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3069,
+      "offset": 3247,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3140,
+      "offset": 3318,
       "length": 13,
       "value": "\"location_id\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3180,
+      "offset": 3358,
       "length": 13,
       "value": "\"merchant_id\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3222,
+      "offset": 3400,
       "length": 15,
       "value": "\"merchant_name\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3265,
+      "offset": 3443,
       "length": 14,
       "value": "\"merchant_lat\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3308,
+      "offset": 3486,
       "length": 15,
       "value": "\"merchant_long\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3358,
+      "offset": 3536,
       "length": 22,
       "value": "\"company_display_name\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3411,
+      "offset": 3589,
       "length": 18,
       "value": "\"company_card_url\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3477,
+      "offset": 3655,
       "length": 14,
       "value": "\"charger_type\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3522,
+      "offset": 3700,
       "length": 17,
       "value": "\"connector_power\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3596,
+      "offset": 3774,
       "length": 19,
       "value": "\"is_tata_everified\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3643,
+      "offset": 3821,
       "length": 14,
       "value": "\"is_everified\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3702,
+      "offset": 3880,
       "length": 14,
       "value": "\"selected_pin\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3761,
+      "offset": 3939,
       "length": 10,
       "value": "\"party_id\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3802,
+      "offset": 3980,
       "length": 17,
       "value": "\"payment_enabled\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3847,
+      "offset": 4025,
       "length": 14,
       "value": "\"rfid_enabled\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3886,
+      "offset": 4064,
       "length": 11,
       "value": "\"last_used\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3929,
+      "offset": 4107,
       "length": 18,
       "value": "\"everified_rating\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 3979,
+      "offset": 4157,
       "length": 20,
       "value": "\"total_no_of_visits\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "IntegerLiteral",
-      "offset": 6788,
+      "offset": 6966,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 7152,
+      "offset": 7330,
       "length": 22,
       "value": "\"ira_map_promotion_id\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 7196,
+      "offset": 7374,
       "length": 15,
       "value": "\"ira_map_title\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 7239,
+      "offset": 7417,
       "length": 21,
       "value": "\"ira_map_description\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "StringLiteral",
-      "offset": 7285,
+      "offset": 7463,
       "length": 19,
       "value": "\"ira_map_image_url\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "IntegerLiteral",
-      "offset": 8451,
+      "offset": 8629,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "IntegerLiteral",
-      "offset": 8472,
+      "offset": 8650,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "BooleanLiteral",
-      "offset": 8499,
+      "offset": 8677,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "BooleanLiteral",
-      "offset": 8530,
+      "offset": 8708,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "IntegerLiteral",
-      "offset": 8566,
+      "offset": 8744,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/HomeCardModels.swift",
       "kind": "IntegerLiteral",
-      "offset": 8599,
+      "offset": 8777,
       "length": 2,
       "value": "25"
     },
@@ -12600,7 +12729,7 @@
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/HomeCard\/TTHomeCardView.swift",
       "kind": "IntegerLiteral",
-      "offset": 20845,
+      "offset": 21415,
       "length": 2,
       "value": "56"
     },
@@ -12630,14 +12759,14 @@
       "kind": "StringLiteral",
       "offset": 542,
       "length": 7,
-      "value": "\"1.2.4\""
+      "value": "\"1.2.5\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/IACServiceHelper.swift",
       "kind": "StringLiteral",
       "offset": 169,
       "length": 7,
-      "value": "\"1.2.4\""
+      "value": "\"1.2.5\""
     },
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/IACServiceHelper.swift",
@@ -12698,7 +12827,14 @@
     {
       "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/InAppChargingSDKiOS.swift",
       "kind": "BooleanLiteral",
-      "offset": 29060,
+      "offset": 29103,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/madhan\/Projects\/IAP\/InAppChargingSDKiOS\/InAppChargingSDKiOS\/InAppChargingSDKiOS.swift",
+      "kind": "BooleanLiteral",
+      "offset": 30047,
       "length": 5,
       "value": "false"
     },

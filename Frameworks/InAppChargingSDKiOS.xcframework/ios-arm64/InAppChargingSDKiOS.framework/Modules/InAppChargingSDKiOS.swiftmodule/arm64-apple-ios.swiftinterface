@@ -68,6 +68,12 @@ public enum RfidButtonState {
   public static var rfidButtonStatePublisher: Combine.AnyPublisher<InAppChargingSDKiOS.RfidButtonState, Swift.Never> {
     get
   }
+  public static var showNearByChargers: Swift.Bool {
+    get
+  }
+  public static var showNearByChargersPublisher: Combine.AnyPublisher<Swift.Bool, Swift.Never> {
+    get
+  }
   public static func getHelperFlowViewController(with request: InAppChargingSDKiOS.IACFlowRequest, viewController: UIKit.UIViewController) throws -> UIKit.UIViewController
   #if compiler(>=5.3) && $NonescapableTypes
   public static func debugStoredSession(forVin vin: Swift.String) -> [Swift.String : Swift.String]?
